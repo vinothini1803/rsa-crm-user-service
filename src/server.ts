@@ -41,15 +41,15 @@ class AppService {
 
   public async initDB() {
     try {
-      // sequelize
-      //   .sync({ alter: true })
-      //   .then((data: any) => {
-      //     this.dbBootstraped = true;
-      //     console.log("connected to database");
-      //   })
-      //   .catch((err: any) => console.log(err));
+      sequelize
+        .sync({ alter: false })
+        .then((data: any) => {
+          this.dbBootstraped = true;
+          console.log("connected to database");
+        })
+        .catch((err: any) => console.log(err));
     } catch (e: any) {
-      console.log({
+      console.log({ 
         message: e.message,
         stack: e.stack,
       });
