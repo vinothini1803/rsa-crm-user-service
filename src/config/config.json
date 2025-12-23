@@ -1,0 +1,209 @@
+{
+  "MasterService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9202",
+    "app-id": "RAS-CRM-user",
+    "api-key": "",
+    "serviceAccess": {
+      "master": "master",
+      "dealers": "dealers",
+      "config": "configs",
+      "asp": "asps"
+    },
+    "endpoint": {
+      "getMasterCaseAdditionalChargeAttachmentData": "case/getData/additionalChargeAttachmentData",
+      "getDealerDetail": "getDealerDetail",
+      "getTotalKmAndServiceCost": "deliveryRequestPrice/getTotalKmAndServiceCost",
+      "getAspServiceCost": "deliveryRequestPrice/getAspServiceCost",
+      "getPriceByClient": "deliveryRequestPrice/getPriceByClient",
+      "getServiceCostByTravelledKm": "deliveryRequestPrice/getServiceCostByTravelledKm",
+      "getPickupAndDropDealerDetail": "getPickupAndDropDealerDetail",
+      "getMasterCaseAttachmentData": "case/getData/attachementData",
+      "getCaseData": "case/getData",
+      "getMasterCaseData": "case/list/getData",
+      "getAspActivitiesData": "asp/activities/data",
+      "getAspActivityServiceData": "asp/activities/data/getServiceDetail",
+      "configs": {
+        "getAllConfig": "configs",
+        "getConfigById": "configs/getById",
+        "getConfigByName": "configs/getByName",
+        "getById": "configs/getById"
+      },
+      "vehicleTypes": {
+        "getAllVehicleTypes": "vehicleTypes"
+      },
+      "vehicleMakes": {
+        "getAllVehicleMakes": "vehicleMakes",
+        "getVehicleMakeById": "vehicleMakes/getById"
+      },
+      "vehicleModels": {
+        "getAllVehicleModels": "vehicleModels",
+        "getVehicleModelById": "vehicleModels/getById"
+      },
+      "clients": {
+        "getAllClients": "clients"
+      },
+      "subject": {
+        "getAllSubject": "caseSubjects"
+      },
+      "service": {
+        "getAllService": "services"
+      },
+      "subServices": {
+        "getAllSubServices": "subServices"
+      },
+      "states": {
+        "getAllState": "states"
+      },
+      "cities": {
+        "getAllCity": "cities",
+        "getById": "cities/getById"
+      },
+      "callCenters": {
+        "getAllCallCenters": "callCenters",
+        "getCallCenterByName": "getCallCenterByName",
+        "getFormData": "getFormData"
+      },
+      "attendanceUpdateVehicle": "attendance/updateVehicle",
+      "attendanceRemoveVehicle": "attendance/removeVehicle",
+      "attendanceCheckVehicleAlreadyExist": "attendance/checkVehicleAlreadyExist",
+      "attendanceGetMasterDetails": "attendance/getMasterDetails",
+      "ownPatrolVehicleHelper": {
+        "getById": "ownPatrolVehicleHelper/getById"
+      },
+      "asps": {
+        "getAllAsp": "asps",
+        "getFilterData": "getFilterData",
+        "getFormData": "getFormData",
+        "getAspDetails": "asps/getDetails",
+        "save": "save",
+        "updateStatus": "updateStatus",
+        "delete": "delete",
+        "aspImport": "aspImport",
+        "aspExport": "aspExport",
+        "getViewData": "getViewData"
+      },
+      "aspMechanics": {
+        "getAllAspMechanic": "aspMechanics",
+        "getAspMechanicDetails": "aspMechanics/getDetails"
+      },
+      "dealers": {
+        "getAllDealers": "dealers",
+        "getFilterData": "getFilterData",
+        "getFormData": "getFormData",
+        "save": "save",
+        "updateStatus": "updateStatus",
+        "delete": "delete",
+        "getViewData": "getViewData",
+        "dealerImport": "dealerImport",
+        "dealerExport": "dealerExport"
+      },
+      "caseStatuses": {
+        "getAllCaseStatuses": "caseStatuses"
+      },
+      "caseCancelReasons": {
+        "getAllCaseCancelReasons": "caseCancelReasons"
+      },
+      "aspActivityRejectReasons": {
+        "getAllAspActivityRejectReasons": "aspActivityRejectReasons"
+      },
+      "aspActivityCancelReasons": {
+        "getAllAspActivityCancelReasons": "aspActivityCancelReasons"
+      },
+      "inventories": {
+        "getAllInventories": "inventories"
+      },
+      "paymentMethods": {
+        "getAllPaymentMethods": "paymentMethods"
+      },
+      "additionalCharges": {
+        "getAllAdditionalCharges": "additionalCharges"
+      },
+      "seeders": {
+        "getAllSeeders": "seeders"
+      },
+      "configTypes": "configTypes",
+      "addresses": "addresses",
+      "caseSubjects": "caseSubjects",
+      "getActivityCharges": "updateActivityCharges",
+      "getNspLocs": "nsp/getLocs",
+      "getMasterDetails": "common/getMasterDetails",
+      "getLanguages": "languages",
+      "getUserStatus": "loginStatus/getUserStatus"
+    }
+  },
+  "caseService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9203",
+    "app-id": "RAS-CRM-user",
+    "api-key": "",
+    "serviceAccess": {
+      "case": "case"
+    },
+    "endpoint": {
+      "case": {
+        "updateDeliveryRequestPickupDateAndTime": "updateDeliveryRequestPickupDateAndTime",
+        "deleteAdditionalChargeAttachment": "deleteAdditionalChargeAttachment",
+        "deleteAdditionalAttachmentByCharge": "deleteAdditionalAttachmentByCharge",
+        "deleteAttachment": "deleteAttachment",
+        "activityCancelledReasonUpdate": "activityCancelledReasonUpdate",
+        "getAdditionalChargeAllAttachment": "getAdditionalChargeAllAttachment",
+        "uploadAdditionalCharge": "uploadAdditionalCharge",
+        "activityPayBalanceAmount": "dealer/activity/payBalanceAmount",
+        "createActivityAspLiveLocations": "createActivityAspLiveLocation",
+        "GetActivityAspLiveLocations": "getActivityAspLiveLocation",
+        "updateActivityActualKmAndCost": "activities/updateActivityActualKmAndCost",
+        "getCaseKmByActivityId": "getCaseKmByActivityId",
+        "getAttachments": "getAllAttachment",
+        "upload": "upload",
+        "createCase": "addNewCase",
+        "updateCase": "updateCase",
+        "getAllCaseList": "getCaseList",
+        "getCaseDetail": "getCaseDetail",
+        "validateSendRequest": "activities/validate-send-request",
+        "getActivityAspList": "activities/aspList",
+        "activityRequest": "activities/request",
+        "getActivityServiceDetail": "asp/activities/getServiceDetail",
+        "aspActivityDashboardDetail": "asp/activities/dasboardDetail",
+        "sendRequestActivities": "asp/sendRequest/activities",
+        "aspActivitiesList": "asp/activities/list",
+        "aspActivityAccept": "asp/activity/accept",
+        "aspActivityReject": "asp/activity/reject",
+        "aspActivityAssign": "asp/activity/assign",
+        "aspMechanicActivityAccept": "asp/activity/mechanic/accept",
+        "addActivityInventory": "asp/activity/addInventory",
+        "dealerActivityAcceptAndPay": "dealer/activity/acceptAndPay",
+        "aspActivityData": "asp/activityData",
+        "updateActivityVehicleNumber": "updateVehicleNumber",
+        "updateActivityChargesDetails": "updateChargesDetails",
+        "activitySendForApproval": "sendForApproval",
+        "activityUpdateStatus": "activities/updateAspActivityStatus",
+        "otpVerification": "activities/verifyOtp",
+        "updateAdditionalCharges": "activities/updateAdditionalCharges",
+        "getActivityCharges": "activityCharges",
+        "updateCaseClose": "caseClose",
+        "updateCaseCancelled": "caseCancelled"
+      },
+      "attendance": {
+        "processNotification": "attendance/processNotification",
+        "getInprogress": "attendance/getInprogress",
+        "validateAttendanceVehicleChange": "attendance/validateVehicleChange"
+      }
+    }
+  },
+  "reportService": {
+    "host": "http://localhost",
+    "version": "api/v1",
+    "port": "9206",
+    "app-id": "",
+    "api-key": "",
+    "serviceAccess": {
+      "report": "report"
+    },
+    "endpoint": {
+      "createReportSyncTableRecord": "createReportSyncTableRecord"
+    }
+  }
+}
